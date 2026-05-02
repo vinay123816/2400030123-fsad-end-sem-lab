@@ -1,0 +1,43 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Gradle
+.gradle/
+build/
+*.gradle
+
+# Misc
+*.log
+*.jar
+*.class
+*.exe
+*.o
+*.so
+*.dll
+
+# Environment
+.env
+.env.local
+*.properties
+
+# Temp files
+temp/
+tmp/
